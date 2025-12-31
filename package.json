@@ -1,0 +1,24 @@
+{
+  "name": "devresume-theme",
+  "version": "1.0.0",
+  "description": "<a href=\"https://themes.3rdwavemedia.com/bootstrap-templates/resume/devresume-free-bootstrap-5-resume-cv-template-for-developers/\" target=\"_blank\"><img src=\"https://themes.3rdwavemedia.com/wp-content/uploads/2019/04/Bootstrap-Resume-CV-Template-DevResume-Promo-1.png\" alt=\"DevResume - Bootstrap 5 Resume/CV Template for Developers\" /></a>",
+  "main": "puppeteer.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ragatzino/DevResume-Theme.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Ragatzino/DevResume-Theme/issues"
+  },
+  "homepage": "https://github.com/Ragatzino/DevResume-Theme#readme",
+  "dependencies": {
+    "puppeteer": "^24.34.0"
+  }
+}
